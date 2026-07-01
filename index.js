@@ -56,7 +56,13 @@ module.exports = {
       throw new TypeError(`Invalid RateLimit-Policy: '${str}' is not a string`);
     }
 
-    const parsed = parser.parse(str);
+    let parsed;
+    try {
+      parsed = parser.parse(str);
+    } catch(err) {
+      throw new TypeError(`Unable to parse RateLimit-Policy: '${err.toString()}'`);
+    }
+
     const output = [];
 
     for (const policy of parsed) {

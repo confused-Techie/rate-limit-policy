@@ -1,6 +1,6 @@
 {
   "name": "rate-limit-policy",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Simple RateLimit-Policy Header Parser.",
   "main": "index.js",
   "scripts": {
