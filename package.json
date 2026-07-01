@@ -1,0 +1,19 @@
+{
+  "name": "rate-limit-policy",
+  "version": "1.0.0",
+  "description": "Simple RateLimit-Policy Header Parser.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test",
+    "parser": "peggy -o parser.js --format es parser.peggy"
+  },
+  "author": "confused-Techie",
+  "license": "MIT",
+  "files": [
+    "index.js",
+    "parser.js"
+  ],
+  "devDependencies": {
+    "peggy": "^5.1.0"
+  }
+}
